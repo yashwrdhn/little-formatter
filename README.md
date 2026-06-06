@@ -1,8 +1,5 @@
-Here is a clean, professional, and completely custom GitHub `README.md` for your local clipboard formatter pipeline. It maps out the architecture precisely, including the `Modelfile` parameters and the streaming Python implementation using Gemma 3 1B.
 
----
-
-# Local Clipboard Markdown Restorer 🚀
+# Local Clipboard Markdown Restorer 
 
 A lightweight, completely private, and air-gapped automation pipeline that fixes whitespace truncation, missing newlines, and mangled layouts when copying text from chat windows.
 
